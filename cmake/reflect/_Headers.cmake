@@ -56,6 +56,6 @@ src/generic/include.h
 set( PUBLIC_HEADERS
 src/MulleCGFoundation.h
 src/NSValue+CGColor.h
-src/generic/MulleObjCLoader+MulleCGFoundation.h
+src/generic/MulleObjCDeps+MulleCGFoundation.h
 )
 

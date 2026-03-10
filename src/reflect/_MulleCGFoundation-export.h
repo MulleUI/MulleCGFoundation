@@ -14,7 +14,7 @@
 
 
 #import "NSValue+CGColor.h"
-#import "MulleObjCLoader+MulleCGFoundation.h"
+#import "MulleObjCDeps+MulleCGFoundation.h"
 
 
 #endif

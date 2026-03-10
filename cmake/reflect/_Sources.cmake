@@ -19,5 +19,5 @@ src/NSValue+CGColor.m
 # contents selected with patternfile ??-source--stage2-sources
 #
 set( STAGE2_SOURCES
-src/generic/MulleObjCLoader+MulleCGFoundation.m
+src/generic/MulleObjCDeps+MulleCGFoundation.m
 )
