@@ -1,0 +1,3 @@
+MulleCGFoundation bridges MulleCG types into the Objective-C Foundation world.
+It provides `NSValue` boxing for `CGColor` and related types, so you can store
+them in collections and use them with key-value coding.
