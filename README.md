@@ -2,7 +2,7 @@
 
 Part of [MulleUI](https://github.com/MulleUI) — UIKit-shaped modular GUI libraries for mulle-objc.
 
-#### 🪐 MulleCGFoundation adds Foundation support to CG types
+#### Part of [MulleUI](https://github.com/MulleUI) — UIKit-shaped modular GUI libraries for mulle-objc.
 
 MulleCGFoundation bridges MulleCG types into the Objective-C Foundation world.
 It provides `NSValue` boxing for `CGColor` and related types, so you can store
@@ -17,6 +17,13 @@ them in collections and use them with key-value coding.
 
 
 
+## Documentation & Guides
+
+* [Coder Guide](asset/howto/coder/mulle-cg-foundation)
+* [Debugger Guide](asset/howto/debugger/mulle-cg-foundation)
+* [Verifier Guide](asset/howto/verifier/mulle-cg-foundation)
+
+
 
 
 ### You are here
@@ -29,7 +36,7 @@ them in collections and use them with key-value coding.
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add MulleCGFoundation to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add MulleCGFoundation to your project:
 
 ``` sh
 mulle-sde add github:MulleUI/MulleCGFoundation
@@ -48,22 +55,22 @@ Add `-isystem src/MulleUI` to your `CFLAGS` and compile all the sources that wer
 
 ## Install
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install MulleCGFoundation and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install MulleCGFoundation and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
    https://github.com/MulleUI/MulleCGFoundation/archive/latest.tar.gz
 ```
 
-### Legacy Installation
+### Manual Installation
 
 Install the requirements:
 
 | Requirements                                 | Description
 |----------------------------------------------|-----------------------
 | [MulleCG](https://github.com/MulleUI/MulleCG)             | Part of [MulleUI](https://github.com/MulleUI) — UIKit-shaped modular GUI libraries for mulle-objc.
-| [MulleFoundation](https://github.com/MulleFoundation/MulleFoundation)             | 💍 Umbrella library for the MulleFoundation
-| [mulle-objc-list](https://github.com/mulle-objc/mulle-objc-list)             | 📒 Lists mulle-objc runtime information contained in executables.
+| [MulleFoundation](https://github.com/MulleFoundation/MulleFoundation)             | 🧱 MulleFoundation amalgamates Foundations projects
+| [mulle-objc-tools](https://github.com/mulle-objc/mulle-objc-tools)             | 📒 Lists mulle-objc runtime information contained in executables.
 
 Download the latest [tar](https://github.com/MulleUI/MulleCGFoundation/archive/refs/tags/latest.tar.gz) or [zip](https://github.com/MulleUI/MulleCGFoundation/archive/refs/tags/latest.zip) archive and unpack it.
 

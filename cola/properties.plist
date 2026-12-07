@@ -1,7 +1,7 @@
 {
    project =
    {
-      description="🪐 MulleCGFoundation adds Foundation support to CG types";
+      description="Part of [MulleUI](https://github.com/MulleUI) — UIKit-shaped modular GUI libraries for mulle-objc.";
       domain="github";
       language="c";
       dialect="objc";
@@ -9,7 +9,7 @@
       user="MulleUI";
       repo="MulleCGFoundation";
       homepage="https://github.com/MulleUI/MulleCGFoundation";
-      license="UNLICENSED";
+      license="BSD-3-Clause";
    };
    dependencies =
    (
@@ -22,7 +22,7 @@
          user="MulleUI";
       },
       {
-         description="💍 Umbrella library for the MulleFoundation";
+         description="🧱 MulleFoundation amalgamates Foundations projects";
          domain="github";
          name="MulleFoundation";
          repo="MulleFoundation";
@@ -32,9 +32,9 @@
       {
          description="📒 Lists mulle-objc runtime information contained in executables.";
          domain="github";
-         name="mulle-objc-list";
-         repo="mulle-objc-list";
-         url="https://github.com/mulle-objc/mulle-objc-list";
+         name="mulle-objc-tools";
+         repo="mulle-objc-tools";
+         url="https://github.com/mulle-objc/mulle-objc-tools";
          user="mulle-objc";
       }
    );
