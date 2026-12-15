@@ -17,6 +17,7 @@ them in collections and use them with key-value coding.
 
 ## Documentation & Guides
 
+* [API Summary](asset/dox/api/toc)
 * [Coder Guide](asset/howto/coder/mulle-cg-foundation)
 * [Debugger Guide](asset/howto/debugger/mulle-cg-foundation)
 * [Verifier Guide](asset/howto/verifier/mulle-cg-foundation)
